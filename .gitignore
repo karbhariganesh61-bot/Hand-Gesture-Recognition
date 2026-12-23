@@ -3,4 +3,4 @@ venv312/
 __pycache__/
 *.pyc
 screenshots/
-.streamlit/secrets.toml
+.streamlit/secrets.tomlgit init
